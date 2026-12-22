@@ -1,10 +1,9 @@
 # QA Converter
 
-**Free online image converter - convert, compress and resize JPG, PNG, WebP and more. No watermarks.**
+**Professional image tools, minus the price tag and the language barrier.**
 
-QA Converter is a privacy-first suite of free browser tools for creators, sellers, students and teams. Convert images between JPG, PNG, WebP, AVIF and HEIC, compress files for faster pages, resize and crop for social and marketplaces, rotate, and remove backgrounds - with no signup required for core tools.
+QA Converter offers free online image and PDF/document tools: a [free online image converter](https://qaconverter.store/image-converter/), [online image compressor](https://qaconverter.store/image-compressor/), resizer, cropper, bulk ZIP download, EXIF remover, image to PDF, PDF to image/Word/JPG/EPUB and DOCX/HEIC/JPG to PDF. 20+ formats, up to 50MB per file, batch processing, no sign-up and no watermarks, in English, Spanish, German, French, Portuguese, Japanese, Chinese and Arabic.
 
-- Website: [qaconverter.store](https://qaconverter.store/)
-- [Image Converter](https://qaconverter.store/image-converter)
-- [Image Compressor](https://qaconverter.store/image-compressor)
+- Website: [QA Converter](https://qaconverter.store/)
 - LinkedIn: [QA Converter](https://www.linkedin.com/company/qa-converter/)
+- Contact: info@qaconverter.store
